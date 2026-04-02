@@ -1,0 +1,4 @@
+2026-03-31 20:53:15.357135: fetch_products: ConnectionError - No connection could be made
+2026-03-31 20:53:17.689238: fetch_product_details: HTTP 404 - Product not found
+2026-03-31 20:56:23.991972: fetch_products: ConnectionError - No connection could be made
+2026-03-31 20:56:24.942570: fetch_product_details: HTTP 404 - Product not found
